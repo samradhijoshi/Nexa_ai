@@ -1,0 +1,6 @@
+{
+  "name": "NEXA AI",
+  "description": "Your personal AI student companion for smart learning, career growth, cybersecurity fundamentals, daily productivity, and progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
